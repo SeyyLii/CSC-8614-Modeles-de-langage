@@ -7,7 +7,7 @@ __pycache__/
 *.bin
 *.safetensors
 .DS_Store
-gpt2_weights/
+gpt2_weights
 sms_spam_collection*
 TP2/ci2/train.csv
 TP2/ci2/test.csv
